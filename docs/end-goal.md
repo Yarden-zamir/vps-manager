@@ -1,11 +1,20 @@
 - easy bootstrap remote vps for deployments
 - easy create from template
+- handling for
     - logs
-    - start.sh
-    - update.sh
+    - start
+    - update minimal downtime
+    - dns / reverse proxy url>app routing
 - push to deploy
     - push to main of a repo tagged in a specific way deploys
 - secrets deployed to servers
 - symlink logs from project dirs to a common logs dir
 - logs ui
 - also deploy none-main branches if they have a prefix
+- creating a new service requires a few simple enough steps that can be easily done by a person, an agent or a script.
+- only caddy, no special dns
+- simple contract/interface for each deployed application(is application the right term? It's not really service in all cases so idk)
+    - Has to have a gh repo
+    - Has to have a log that writes to a location defined in env var as well as to stdout
+    - Has to have a health endpoint if longrunning
+    - All persistent data has to be written to a specific location defined in env var

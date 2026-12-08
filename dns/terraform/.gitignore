@@ -1,6 +1,0 @@
-.terraform/
-*.tfplan
-terraform.tfstate.backup
-
-
-
